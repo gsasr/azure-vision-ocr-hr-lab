@@ -1,0 +1,15 @@
+{
+  "service": "Azure Vision Image Analysis 4.0 Read",
+  "api_version": "2024-02-01",
+  "resource_group": "rg-dio-vision-ocr-hr",
+  "resource": "vision-dio-ocr-gsasr",
+  "sku": "F0",
+  "region": "eastus",
+  "image_count": 3,
+  "executed_at_utc": "2026-12-10T19:36:01+00:00",
+  "request_summary": [
+    "01-treinamento.png | HTTP 200 | 7 linhas | modelo 2023-10-01",
+    "02-turno.png | HTTP 200 | 6 linhas | modelo 2023-10-01",
+    "03-seguranca.png | HTTP 200 | 6 linhas | modelo 2023-10-01"
+  ]
+}

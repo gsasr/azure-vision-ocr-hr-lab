@@ -1,0 +1,5 @@
+{
+  "engine": "tesseract 5.5.0",
+  "language": "por",
+  "psm": 6
+}

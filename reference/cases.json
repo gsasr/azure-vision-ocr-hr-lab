@@ -1,0 +1,14 @@
+[
+  {
+    "id": "01-treinamento",
+    "condition": "clean"
+  },
+  {
+    "id": "02-turno",
+    "condition": "rotation"
+  },
+  {
+    "id": "03-seguranca",
+    "condition": "low_contrast"
+  }
+]

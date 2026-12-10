@@ -1,0 +1,35 @@
+{
+  "engine": "local",
+  "normalization": "NFC + whitespace; case, punctuation and accents retained",
+  "cases": [
+    {
+      "case": "01-treinamento",
+      "characters": 153,
+      "character_errors": 0,
+      "CER": 0.0,
+      "words": 22,
+      "word_errors": 0,
+      "WER": 0.0
+    },
+    {
+      "case": "02-turno",
+      "characters": 130,
+      "character_errors": 6,
+      "CER": 0.046153846153846156,
+      "words": 21,
+      "word_errors": 4,
+      "WER": 0.19047619047619047
+    },
+    {
+      "case": "03-seguranca",
+      "characters": 153,
+      "character_errors": 0,
+      "CER": 0.0,
+      "words": 22,
+      "word_errors": 0,
+      "WER": 0.0
+    }
+  ],
+  "micro_CER": 0.013761467889908258,
+  "micro_WER": 0.06153846153846154
+}
